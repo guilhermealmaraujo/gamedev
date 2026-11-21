@@ -34,6 +34,14 @@ footer{max-width:720px;margin:0 auto;padding:2rem 0;border-top:1px solid var(--l
 @media(max-width:650px){header{margin-top:0}main{margin-bottom:0}body::before{background-position:62% center}}
 @media print{body::before{display:none}header,main{margin-top:0;margin-bottom:0;background:white;box-shadow:none}}
 @media print{header{padding:0;gap:1cm}body{font-size:10pt;line-height:1.55;background:white;color:#292620;--ink:#292620;--muted:#625c52;--gold:#755332;--line:#cfc1a9;color-scheme:light}nav,.skip,footer{display:none}main{padding:0}section{margin-top:1cm}figure{break-inside:avoid}h2{break-after:avoid}a{text-decoration:none}.portrait img{box-shadow:none}section figure img{max-height:15cm;object-fit:contain}}
+
+body{padding-bottom:150px}
+.music-player{position:fixed;bottom:1rem;right:1rem;z-index:10;width:min(420px,calc(100% - 2rem));padding:.8rem 1rem;background:rgba(13,21,29,.94);border:1px solid var(--line);border-radius:14px;box-shadow:0 8px 30px #0008;backdrop-filter:blur(12px);font: .85rem/1.4 Georgia,serif}
+.music-player strong{display:block;color:var(--gold);font-weight:400}
+.music-player small{display:block;color:var(--muted);margin:.2rem 0 .6rem}
+.music-player audio{display:block;width:100%;height:36px}
+.music-player .music-status{display:block;margin-top:.4rem;font-size:.75rem;color:var(--muted)}
+@media print{.music-player{display:none}body{padding-bottom:0}}
 </style></head><body>
 <a class="skip" href="#historia">Ir para a história</a>
 <header id="inicio"><div><div class="eyebrow">Wildemount</div><h1>Ulrich<br>Kessler</h1><p class="subtitle">Background aberto · Versão para todos na mesa</p>
@@ -53,4 +61,47 @@ footer{max-width:720px;margin:0 auto;padding:2rem 0;border-top:1px solid var(--l
 <p>Ulrich ficou um instante de joelhos. Havia anos que suas mãos não curavam ninguém. Ainda se perguntava de onde vinha aquele poder, mas agora entendia por que o calor o fizera reconsiderar a proposta de Seressa. Na sala de mapas, sentira o bastante para aceitar a missão. No cais, com a mão ainda pousada no braço do carregador, reconheceu aquilo como um chamado.</p>
 <figure class=""><a href="/gamedev/docs/wildemounts-backgrounds-and-characters-conections/background-aberto/ulrich-cura-no-cais.png" aria-label="Ampliar imagem — Ulrich cura o braço de um carregador com a imposição das mãos ao pôr do sol."><img src="/gamedev/docs/wildemounts-backgrounds-and-characters-conections/background-aberto/ulrich-cura-no-cais.png" alt="Ulrich cura o braço de um carregador com a imposição das mãos ao pôr do sol." loading="lazy" width="1536" height="1024"></a><figcaption>Nos cais de Porto Damali, o calor voltou às suas mãos.</figcaption></figure><div class="closing"><p>Quem o encontra entre as carroças vê um guerreiro sagrado de cinquenta e cinco anos, com o cansaço de quem passou boa parte da vida na estrada. Durante anos, Ulrich acreditou que, se a lei fosse aplicada com rigor suficiente, chegaria o dia em que todos viveriam em paz. Em nome dessa paz, tomou decisões que ninguém poderia desfazer.</p>
 <p>Agora, em Porto Damali, seguia o rastro de algumas caixas. Queria descobrir quem as recebera antes que o culto pudesse usar o que havia dentro delas. Talvez a redenção começasse por uma tarefa assim. Quando fugiu de Zadash, escolhera deixar para trás as consequências do que fizera. Desta vez, podia ter recusado a missão de Seressa e voltado à vida de escolta. Escolheu ficar.</p>
-</div></section><footer><a href="/gamedev/docs/wildemounts-backgrounds-and-characters-conections/background-aberto/ulrich-kessler-background-aberto.md">Texto em Markdown</a><a href="#inicio">Voltar ao início</a></footer></main></body></html>
+</div></section><footer><a href="/gamedev/docs/wildemounts-backgrounds-and-characters-conections/background-aberto/ulrich-kessler-background-aberto.md">Texto em Markdown</a><a href="#inicio">Voltar ao início</a></footer></main>
+<aside class="music-player" aria-label="Música ambiente">
+<strong>Chevaliers de Sangreal</strong>
+<small>Violino por Rusanda Panfili</small>
+<audio id="ambient-music" controls loop preload="none" aria-label="Reproduzir ou pausar música ambiente">
+<source src="/gamedev/tables/wildemount/ulrich-kessler/audio/chevaliers-de-sangreal-violin.mp3" type="audio/mpeg">
+Seu navegador não suporta reprodução de áudio.
+</audio>
+<span class="music-status" id="music-status" role="status">Toque na página ou dê scroll para iniciar a música.</span>
+</aside>
+<script>
+(() => {
+  const audio = document.getElementById('ambient-music');
+  const status = document.getElementById('music-status');
+  const player = audio.closest('.music-player');
+  const events = ['pointerdown', 'keydown', 'scroll'];
+  let pending = false;
+  audio.volume = 0.25;
+  const detach = () => events.forEach(type => window.removeEventListener(type, start));
+  async function start(event) {
+    if (pending || player.contains(event.target)) return;
+    if (event.type === 'keydown' && !['Enter', ' ', 'ArrowDown', 'PageDown'].includes(event.key)) return;
+    pending = true;
+    try {
+      await audio.play();
+    } catch {
+      status.textContent = 'Use o botão de tocar para iniciar a música.';
+    } finally {
+      pending = false;
+    }
+  }
+  audio.addEventListener('play', () => {
+    detach();
+    status.textContent = 'Música ambiente tocando.';
+  });
+  audio.addEventListener('pause', () => { status.textContent = 'Música pausada.'; });
+  audio.addEventListener('error', () => {
+    detach();
+    status.textContent = 'Não foi possível carregar a música.';
+  });
+  events.forEach(type => window.addEventListener(type, start, { passive: true }));
+})();
+</script>
+</body></html>
