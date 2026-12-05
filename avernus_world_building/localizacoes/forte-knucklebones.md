@@ -4,7 +4,7 @@ Uma colina de pedra em forma de mão se ergue dentro de uma muralha de ossos e m
 
 ![Vista externa do Forte Knucklebones](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAnKykG-7YFFOvUrjgm9bOL_MP9dt4allpgBIV44PI5g&s=10)
 
-[Índice de Avernus](localizacoes.md) · [Arte do hexágono](reference_materials/Points%20of%20Interest%20Hexes/I4.%20FORT%20KNUCKLEBONES.jpg)
+[Índice de Avernus](../localizacoes.md) · [Arte do hexágono](../assets/Points%20of%20Interest%20Hexes/I4.%20FORT%20KNUCKLEBONES.jpg)
 
 ## Áreas
 
@@ -72,4 +72,4 @@ Uma colina de pedra em forma de mão se ergue dentro de uma muralha de ossos e m
 
 ## Referência
 
-Protótipo baseado nas suas cenas de Knucklebones. As possibilidades de entrada e negociação são pontos de partida para improviso. O ritual com a relíquia de Eric e as suas visões fica nos materiais da campanha. [Cenas de Knucklebones](reference_materials/Past%20Scenes%20-%20Example%20of%20Location/)
+Protótipo baseado nas suas cenas de Knucklebones. As possibilidades de entrada e negociação são pontos de partida para improviso. O ritual com a relíquia de Eric e as suas visões fica nos materiais da campanha. [Cenas de Knucklebones](../referencias/Past%20Scenes%20-%20Example%20of%20Location/)

@@ -24,4 +24,4 @@
 - Os redcaps continuam trabalhando e protegendo o forte quando Maggie sai. Barnabas passa a maior parte do tempo estudando magia infernal e sai ainda menos que os mecânicos.
 - A ficha registra a frequência relativa das saídas. A presença em cada visita e as necessidades imediatas da oficina podem ser definidas na sessão. Porcentagens e tabelas aleatórias ficam como ferramentas opcionais para desenvolver depois.
 
-[Ficha piloto do Forte Knucklebones](forte-knucklebones.md)
+[Ficha piloto do Forte Knucklebones](localizacoes/forte-knucklebones.md)
