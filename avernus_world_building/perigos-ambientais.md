@@ -2,6 +2,8 @@
 
 Ideias para o hexmap, começando pelos arredores do [Forte Knucklebones](localizacoes/forte-knucklebones.md). As ocorrências concretas estão na [lista de eventos de viagem](eventos-de-viagem.md).
 
+Declarar as atividades exigidas evita automaticamente o efeito negativo do perigo, sem teste. Veja a [regra no glossário](termos-de-viagem.md#atributos-de-um-environmental-hazard).
+
 | Perigo | Descrição | Onde pode ocorrer |
 | --- | --- | --- |
 | Campos expostos a ventos abrasivos | Ventos quentes levantam poeira e cascalho cortante em terreno aberto. | Imediações do Forte Knucklebones (I4). |
@@ -33,3 +35,11 @@ As ideias de cometas, ventos abrasivos, enxames, piche, areia movediça e margen
 | Opressão psíquica | Pensamentos e vozes hostis afetam quem fica exposto à influência infernal. | Áreas de influência a definir no mapa. |
 
 Fontes locais em [Hexcraw Rules](../reference-material/avernus/Hexcrawl/Hexcraw%20Rules/). *Terrenos*, *Efeitos de Terreno*, *Clima*, *Perigos na Exploração de Avernus* e *Tabelas por terreno*.
+
+## Guerra Sangrenta
+
+| Perigo | Descrição | Onde pode ocorrer |
+| --- | --- | --- |
+| Campos de munição esquecida | Projéteis infernais ainda encantados jazem sob a poeira e podem despertar quando uma máquina passa perto. | Antigos campos de batalha e arredores de depósitos saqueados. |
+| Terreno encharcado de icor | Icor demoníaco se acumula sob uma película seca que pode ceder sob viajantes ou veículos. | Depressões a jusante de antigos campos de batalha. |
+| Corredor de bombardeio | Salvas infernais e demoníacas atingem repetidamente uma faixa aberta, com pausas entre os impactos. | Terreno aberto entre posições de uma frente ativa da Guerra Sangrenta. |

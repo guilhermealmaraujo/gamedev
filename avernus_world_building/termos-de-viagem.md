@@ -6,9 +6,22 @@ As definições seguem o [documento de exploração de Stormwreck](../portfolio/
 | --- | --- | --- |
 | **Environmental Hazard** · Perigo ambiental | Condição natural, mágica ou causada por alguém que ameaça a segurança, a saúde ou a sobrevivência de quem passa pela área. A condição define a que risco a expedição está exposta durante a travessia. | Gases vulcânicos tóxicos saem do chão e se espalham pela região. |
 | **Travel Event** · Evento de viagem | Desafio concreto que surge durante o percurso. Pode estar associado a um hexágono fixo ou ser gerado aleatoriamente. Pode envolver um teste de uma atividade que o grupo já realiza durante a viagem. | Uma nuvem densa de gás se desloca na direção da expedição e ameaça envolvê-la. A emboscada de um predador também é um evento de viagem. |
-| **Environmental Hazard Activity** · Atividade para lidar com um perigo ambiental | Ação que um ou mais membros da expedição podem realizar durante a travessia para reduzir o risco, evitar uma consequência ou obter uma vantagem. A referência chama essas ações de *Environmental Activities*. Cada atividade indica o que acontece quando é realizada ou omitida e pode envolver um teste. | *Fumarole Navigation* é a atividade de guiar a expedição entre os gases vulcânicos. Também pode ser usada para reagir à aproximação da nuvem de gás. |
+| **Environmental Hazard Activity** · Atividade para lidar com um perigo ambiental | Ação que um ou mais membros da expedição declaram durante a travessia para evitar automaticamente o efeito negativo do perigo. A referência chama essas ações de *Environmental Activities*. Em Avernus, qualquer teste ligado à atividade é resolvido no evento de viagem que o pedir. | Declarar *Fumarole Navigation* protege da exposição habitual aos gases. Uma nuvem avançando sobre a rota pode exigir um teste no evento de viagem. |
 
 Na ficha de uma área, o **perigo** responde a “a que estamos expostos?”. Durante a viagem, o **evento** responde a “o que aconteceu agora?”. A **atividade** responde a “o que os personagens podem fazer a respeito?”. Uma área com gases pode exigir atenção durante toda a travessia, mesmo numa vigília em que nenhuma nuvem densa cruza a rota.
+
+## Atributos de um Environmental Hazard
+
+| Atributo | O que registrar |
+| --- | --- |
+| **Nome** | Um título curto para identificar o perigo no mapa ou no Journal. Exemplo: *Área de tempestade de meteoros*. |
+| **Descrição** | Uma descrição breve do fenômeno, com pelo menos um sinal que a expedição possa perceber pela visão, audição ou outro sentido. Exemplo: rastros de fogo riscam o horizonte e clarões iluminam o chão onde os meteoros caem. |
+| **Atividades que anulam o perigo** | Uma ou mais atividades capazes de evitar os efeitos negativos. Indique a modalidade de viagem a que cada uma se aplica, como a pé ou em veículo terrestre, voador ou naval. Especifique quem precisa agir, se a ação de uma pessoa protege o grupo e se várias pessoas precisam realizar atividades em paralelo, iguais ou diferentes. |
+| **Efeito negativo do perigo** | O que acontece com quem fica exposto sem a proteção das atividades previstas para a travessia. |
+
+**Regra de resolução.** Basta que os membros exigidos declarem as atividades aplicáveis à modalidade de viagem, incluindo as que precisam ocorrer em paralelo. O efeito negativo do EH é evitado automaticamente. Qualquer rolagem da atividade pertence ao TE que a solicitar. O próprio TE define as consequências do teste.
+
+As atividades listadas são respostas preparadas para a travessia. Os jogadores podem propor outra forma de lidar com o perigo. O mestre pode reconhecer que a proposta elimina a exposição ou definir uma atividade na hora. O procedimento para criar e resolver essa atividade fica para a definição de **Atividades**.
 
 ## Relações entre perigo, atividade e evento
 
@@ -27,8 +40,8 @@ As relações inversas ficam em aberto. Podemos decidir se uma atividade será r
 | Tipo | Estático · posição fixa | Dinâmico · posição ou alcance variável |
 | --- | --- | --- |
 | **Environmental Hazard (EH)** | Um campo de poços de piche expõe a expedição a solo instável ao atravessar a região. | Um enxame errante ameaça a expedição na faixa que ocupa durante a vigília. |
-| **Travel Event (TE)** | Uma crosta de piche cede quando o grupo atravessa uma passagem específica. O evento está ligado àquele hexágono. | Uma frente de cascalho corta a rota onde a trajetória dela cruza a do grupo. |
+| **Travel Event (TE)** | Uma passagem já desabada interrompe a rota em um hexágono específico. A expedição encontra o bloqueio ao chegar. | Uma frente de cascalho corta a rota onde a trajetória dela cruza a do grupo. |
 
-Ao descrever um perigo ou evento, registre **onde pode afetar o grupo** e **quando entra em jogo**. A bacia do Círculo de Chamas tem contorno fixo e pode concentrar vapor corrosivo sob calor intenso. Uma nuvem que sai dessa bacia e cruza a estrada pode ser um evento dinâmico. Nos arredores de Knucklebones, os campos expostos podem ser o perigo fixo, e a passagem da frente de cascalho, o evento móvel.
+**Estáticos** já estão presentes em um ponto ou área fixa do mapa. A chegada da expedição determina quando ela os encontra. **Dinâmicos** surgem quando uma condição é atendida, e sua posição no mapa é definida durante a viagem. O critério para escolher essa posição fica para a próxima etapa.
 
 [Ideias de perigos ambientais para Avernus](perigos-ambientais.md)

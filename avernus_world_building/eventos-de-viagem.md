@@ -2,6 +2,8 @@
 
 Ocorrências que podem surgir durante uma travessia. Veja também as [ideias de perigos ambientais](perigos-ambientais.md) e o [glossário de viagem](termos-de-viagem.md).
 
+Quando uma atividade pede um teste, a rolagem e suas consequências pertencem ao evento de viagem. A proteção contra o perigo ambiental já é resolvida pela declaração das atividades exigidas.
+
 | Evento | O que acontece | Onde pode ocorrer |
 | --- | --- | --- |
 | Frente de cascalho | Uma frente de poeira e cascalho cruza a rota. A visibilidade cai quando os primeiros fragmentos atingem a expedição. | Campos expostos nas imediações do Forte Knucklebones (I4). |
@@ -36,3 +38,14 @@ Ideias adaptadas do [vídeo sobre Avernus, a partir de 3:04](https://www.youtube
 | Chuva de almas no Estige | Almas caem no rio à vista dos viajantes. | Corredor do Estige. |
 
 Fontes locais em [Hexcraw Rules](../reference-material/avernus/Hexcrawl/Hexcraw%20Rules/). *Terrenos*, *Efeitos de Terreno*, *Clima*, *Eventos Aleatórios*, *Tabelas por terreno* e *tabelas_encontros_avernus.xlsx*.
+
+## Guerra Sangrenta
+
+| Evento | O que acontece | Onde pode ocorrer |
+| --- | --- | --- |
+| Projétil desperta | O calor de uma máquina infernal acende as runas de um projétil soterrado junto à rota. | Campos de munição esquecida. |
+| Detonação distante | Uma explosão à frente revela que o atalho passa por um campo de munição esquecida. | Antigos campos de batalha ou arredores de depósitos saqueados. |
+| Crosta de icor rompe | Uma roda afunda sob a camada seca, expondo o icor e respingando em quem tenta soltá-la. | Terreno encharcado de icor. |
+| Icor sobe pelas fendas | Um tremor faz o icor brotar pelas rachaduras e cobrir o caminho de volta. | Depressões encharcadas de icor. |
+| Salvas mudam de direção | Os impactos começam a cair na rota que a expedição escolheu. | Corredor de bombardeio. |
+| Silêncio entre salvas | Os impactos cessam por um momento. O grupo pode tentar cruzar ou esperar para ver se a pausa dura. | Corredor de bombardeio. |
