@@ -25,3 +25,12 @@
 - A ficha registra a frequência relativa das saídas. A presença em cada visita e as necessidades imediatas da oficina podem ser definidas na sessão. Porcentagens e tabelas aleatórias ficam como ferramentas opcionais para desenvolver depois.
 
 [Ficha piloto do Forte Knucklebones](localizacoes/forte-knucklebones.md)
+
+## Hierarquia de mapas e Journals
+
+- **Mapa de hexágonos de Avernus.** As áreas clicáveis representam regiões do mapa. O Journal de cada região descreve o terreno e seus perigos e lista, com links, as localidades que ficam dentro dela.
+- **Journal da localidade no hexmap.** Contém uma descrição breve, a imagem da vista de chegada, uma lista de NPCs com uma linha por entrada e uma lista de áreas com uma linha por entrada. Quando houver uma cena própria, o Journal oferece acesso a ela.
+- **Mapa da localidade.** Uma cena mais detalhada pode apresentar mais divisões do que o resumo no hexmap. Cada subárea clicável abre um Journal com os links para as sublocalidades que ficam dentro dela. Uma sublocalidade pode ter um mapa próprio quando for útil para a exploração.
+- **Pertencimento e travessias.** As listas das áreas indicam onde cada local fica. Uma rota que liga duas áreas pode aparecer no nível do mapa que contém ambas, com notas próprias para cada travessia relevante.
+
+Em Elturel, o mapa da cidade pode ter as subáreas **Leste** (Docas e Armazém) e **Oeste** (Alto Salão e Santa Academia). O resumo da cidade pode agrupar as **Pontes de Torm** numa linha, enquanto o mapa de Elturel pode ter um Journal para cada ponte. Esse exemplo ilustra a estrutura das fichas. A posição dos locais deve seguir o mapa adotado para a cidade.
