@@ -4,6 +4,16 @@ Ocorrências que podem surgir durante uma travessia. Veja também as [ideias de 
 
 Quando uma atividade pede um teste, a rolagem e suas consequências pertencem ao evento de viagem. A proteção contra o perigo ambiental já é resolvida pela declaração das atividades exigidas.
 
+## Mudança Súbita na Trajetória de um Meteoro
+
+- **Nome** — Mudança Súbita na Trajetória de um Meteoro.
+- **Descrição** — Durante a travessia de uma tempestade de meteoros, um rastro de fogo que parecia passar longe se curva na direção da expedição.
+- **Teste de atividade sugerido** — Quem já estava **Projetando Trajetórias de Meteoros** pode fazer um teste para avisar o grupo a tempo. Se ninguém estava executando a atividade, vá direto para **Falha**.
+- **Sucesso** — O aviso chega a tempo e a expedição sai da trajetória do impacto.
+- **Falha** — A pé, quem está na trajetória pode tentar uma salvaguarda de Destreza para se esquivar. Em veículo terrestre, o piloto pode testar Pilotagem para desviar sem danificar a máquina.
+
+## Ideias adaptadas do vídeo
+
 | Evento | O que acontece | Onde pode ocorrer |
 | --- | --- | --- |
 | Frente de cascalho | Uma frente de poeira e cascalho cruza a rota. A visibilidade cai quando os primeiros fragmentos atingem a expedição. | Campos expostos nas imediações do Forte Knucklebones (I4). |

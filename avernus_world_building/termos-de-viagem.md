@@ -23,6 +23,18 @@ Na ficha de uma área, o **perigo** responde a “a que estamos expostos?”. Du
 
 As atividades listadas são respostas preparadas para a travessia. Os jogadores podem propor outra forma de lidar com o perigo. O mestre pode reconhecer que a proposta elimina a exposição ou definir uma atividade na hora. O procedimento para criar e resolver essa atividade fica para a definição de **Atividades**.
 
+## Atributos de um Travel Event
+
+| Atributo | O que registrar |
+| --- | --- |
+| **Nome** | Um título curto para identificar o acontecimento. |
+| **Descrição** | O que acabou de acontecer e quais sinais a expedição percebe. O evento costuma ser súbito e exigir reação imediata. Quando derivar de um perigo ambiental, descreva o que mudou durante a travessia. |
+| **Teste de atividade sugerido** | Quais atividades precisam estar em execução antes do evento e quem pode rolar. Se houver várias, indique se qualquer uma habilita o teste ou se é preciso combiná-las. Se a exigência não estiver cumprida, vá direto para **Falha**. |
+| **Sucesso** | O que acontece quando o teste inicial é bem-sucedido. |
+| **Falha** | A consequência do teste malsucedido ou da falha automática. Este ramo pode incluir uma reação de última hora, com testes conforme a modalidade de viagem, ou um desafio de perícias (*Skill Challenge*) descrito aqui. |
+
+Declarar a atividade evita o efeito habitual do EH. O teste do TE resolve a resposta a uma ocorrência específica. A falha automática pula o teste inicial e leva ao ramo de **Falha**, onde ainda podem existir reações. Um TE sem EH associado também pode usar uma atividade geral, como **Vigiar**. [Exemplo de mudança na trajetória de um meteoro](eventos-de-viagem.md#mudança-súbita-na-trajetória-de-um-meteoro)
+
 ## Relações entre perigo, atividade e evento
 
 - **Perigo → atividades (1 para 1 ou 1 para N).** Todo perigo ambiental tem pelo menos uma atividade associada. O material de Stormwreck prevê que um perigo possa exigir uma ou mais atividades conforme a travessia.
