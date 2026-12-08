@@ -13,10 +13,20 @@ Horário de Londres, registrado na criação do log.
 **Para retomar ao definir EHs e TEs estáticos e dinâmicos.** Um EH ou TE estático já está presente em um ponto ou área fixa do mapa. A expedição pode encontrá-lo ao passar por ali. Para os dinâmicos, definir a condição que faz o fenômeno surgir e como escolher sua posição no mapa. A proposta é colocá-lo no hexágono da expedição, adiante na rota ou numa área próxima de onde possa cruzar o trajeto. A posição exata fica em aberto. Quando fizer sentido, dar sinais com antecedência para que o grupo possa reagir ou mudar de caminho. [Distinção no glossário](termos-de-viagem.md#perigos-e-eventos-estáticos-ou-dinâmicos)
 ## 7 de dezembro de 2026 — Definição dos eventos de viagem
 
-**Nesta sessão.** Definimos os cinco atributos dos Travel Events. A atividade em execução habilita o teste inicial. Sem a atividade exigida, o evento segue direto para **Falha**, que pode incluir uma reação de última hora. Usamos a mudança súbita na trajetória de um meteoro como exemplo. [Glossário de viagem](termos-de-viagem.md#atributos-de-um-travel-event) · [Exemplo de evento](eventos-de-viagem.md#mudança-súbita-na-trajetória-de-um-meteoro)
+**Nesta sessão.** Definimos os cinco atributos dos Travel Events. A atividade em execução habilita o teste inicial. Sem a atividade exigida, o evento segue direto para **Falha**, que pode incluir uma reação de última hora. Usamos a mudança súbita na trajetória de um meteoro como exemplo. [Glossário de viagem](termos-de-viagem.md#atributos-de-um-travel-event) · [Exemplo de evento](exemplos-de-viagem/chuva-de-meteoros.md#mudança-súbita-na-trajetória-de-um-meteoro)
 
 **Próxima sessão.**
 
 1. **Definir os atributos das Activities.** Registrar quem precisa agir, quais modalidades de viagem se aplicam e quando as ações precisam ocorrer em paralelo. Definir como registrar a proteção por atividade declarada, por equipamento ou pela combinação dos dois. Incluir como lidar com soluções improvisadas e como indicar quais atividades habilitam um teste no TE.
 2. **Completar as regras de EHs e TEs estáticos e dinâmicos.** Os estáticos já existem no ponto ou área marcada. Para os dinâmicos, definir a condição de surgimento, onde aparecem em relação à expedição e quando o grupo pode percebê-los a tempo de reagir.
-3. **Conferir a sequência com o exemplo dos meteoros.** Usar o perigo, a atividade de projetar trajetórias e a mudança súbita do meteoro para conferir o que protege durante a travessia e o que acontece quando o evento exige um teste.
+3. **Conferir a sequência com o exemplo dos meteoros.** Usar o perigo, a atividade **Observar Trajetórias dos Meteoros** e a mudança súbita do meteoro para conferir o que protege durante a travessia e o que acontece quando o evento exige um teste.
+
+## 8 de dezembro de 2026 — Activities e primeiros exemplos de viagem
+
+**Nesta sessão.** Definimos os cinco atributos das Activities e como **Not Performing** complementa o **Efeito negativo do perigo**. Acrescentamos o atributo **Tipo** aos EHs e detalhamos a distinção entre ocorrências estáticas e dinâmicas. Criamos o compêndio de exemplos com a **Chuva de Meteoros**, a atividade **Observar Trajetórias dos Meteoros** e o TE **Mudança Súbita na Trajetória de um Meteoro**, com os cinco atributos do glossário. [Glossário](termos-de-viagem.md) · [Compêndio](exemplos-de-viagem/README.md)
+
+**Próxima sessão.**
+
+1. **Dar mecânica de jogo à Chuva de Meteoros.** Definir com que frequência pode ocorrer um impacto, quem ou o que é atingido, o dano e as CDs. Conferir os resultados do teste inicial e das reações de última hora a pé ou em veículo. Verificar se alguma magia existente oferece uma referência adequada. Se houver, citar a magia e indicar o que foi adaptado. [Ficha da Chuva de Meteoros](exemplos-de-viagem/chuva-de-meteoros.md)
+2. **Criar o exemplo Gases Tóxicos Vulcânicos.** Usar a zona vulcânica ao sul de Knucklebones como referência para um EH estático. Escrever na mesma ficha a atividade ou o equipamento que protege na travessia e pelo menos um TE relacionado.
+3. **Fechar as pendências da pauta anterior.** Nos dois exemplos, conferir quem precisa agir, quais modalidades de viagem se aplicam, quando ações ocorrem em paralelo e como tratar equipamento ou soluções improvisadas. Para ocorrências dinâmicas, testar onde elas aparecem em relação à expedição e quais sinais dão tempo de reagir.

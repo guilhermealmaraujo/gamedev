@@ -4,6 +4,8 @@ Ideias para o hexmap, começando pelos arredores do [Forte Knucklebones](localiz
 
 Declarar as atividades exigidas evita automaticamente o efeito negativo do perigo, sem teste. Veja a [regra no glossário](termos-de-viagem.md#atributos-de-um-environmental-hazard).
 
+Na ficha completa do EH, registre o **Tipo**. Um perigo estático já existe em um ponto ou área fixa, indicada na descrição. Para um perigo dinâmico, registre a condição de surgimento, a área em que pode ocorrer e o que o encerra. Uma rolagem de clima, por exemplo, pode iniciar uma **Chuva de Meteoros** por oito horas na região da expedição. [Estáticos e dinâmicos](termos-de-viagem.md#perigos-e-eventos-estáticos-ou-dinâmicos)
+
 | Perigo | Descrição | Onde pode ocorrer |
 | --- | --- | --- |
 | Campos expostos a ventos abrasivos | Ventos quentes levantam poeira e cascalho cortante em terreno aberto. | Imediações do Forte Knucklebones (I4). |

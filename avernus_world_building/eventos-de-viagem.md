@@ -4,13 +4,9 @@ Ocorrências que podem surgir durante uma travessia. Veja também as [ideias de 
 
 Quando uma atividade pede um teste, a rolagem e suas consequências pertencem ao evento de viagem. A proteção contra o perigo ambiental já é resolvida pela declaração das atividades exigidas.
 
-## Mudança Súbita na Trajetória de um Meteoro
+Um TE **estático** já está no ponto marcado e é encontrado quando a expedição chega. Um TE **dinâmico** surge quando uma condição é atendida, perto da expedição e dentro da área em que pode ocorrer. [Estáticos e dinâmicos](termos-de-viagem.md#perigos-e-eventos-estáticos-ou-dinâmicos)
 
-- **Nome** — Mudança Súbita na Trajetória de um Meteoro.
-- **Descrição** — Durante a travessia de uma tempestade de meteoros, um rastro de fogo que parecia passar longe se curva na direção da expedição.
-- **Teste de atividade sugerido** — Quem já estava **Projetando Trajetórias de Meteoros** pode fazer um teste para avisar o grupo a tempo. Se ninguém estava executando a atividade, vá direto para **Falha**.
-- **Sucesso** — O aviso chega a tempo e a expedição sai da trajetória do impacto.
-- **Falha** — A pé, quem está na trajetória pode tentar uma salvaguarda de Destreza para se esquivar. Em veículo terrestre, o piloto pode testar Pilotagem para desviar sem danificar a máquina.
+[Exemplo completo de Mudança Súbita na Trajetória de um Meteoro](exemplos-de-viagem/chuva-de-meteoros.md#mudança-súbita-na-trajetória-de-um-meteoro)
 
 ## Ideias adaptadas do vídeo
 

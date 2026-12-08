@@ -15,13 +15,14 @@ Na ficha de uma área, o **perigo** responde a “a que estamos expostos?”. Du
 | Atributo | O que registrar |
 | --- | --- |
 | **Nome** | Um título curto para identificar o perigo no mapa ou no Journal. Exemplo: *Área de tempestade de meteoros*. |
+| **Tipo** | **Estático** ou **dinâmico**. Para um perigo estático, indique na descrição o ponto ou a área fixa do mapa. Para um dinâmico, registre a condição de surgimento, a área em que pode ocorrer e o que o encerra. |
 | **Descrição** | Uma descrição breve do fenômeno, com pelo menos um sinal que a expedição possa perceber pela visão, audição ou outro sentido. Exemplo: rastros de fogo riscam o horizonte e clarões iluminam o chão onde os meteoros caem. |
 | **Atividades que anulam o perigo** | Uma ou mais atividades capazes de evitar os efeitos negativos. Indique a modalidade de viagem a que cada uma se aplica, como a pé ou em veículo terrestre, voador ou naval. Especifique quem precisa agir, se a ação de uma pessoa protege o grupo e se várias pessoas precisam realizar atividades em paralelo, iguais ou diferentes. |
 | **Efeito negativo do perigo** | O que acontece com quem fica exposto sem a proteção das atividades previstas para a travessia. |
 
 **Regra de resolução.** Basta que os membros exigidos declarem as atividades aplicáveis à modalidade de viagem, incluindo as que precisam ocorrer em paralelo. O efeito negativo do EH é evitado automaticamente. Qualquer rolagem da atividade pertence ao TE que a solicitar. O próprio TE define as consequências do teste.
 
-As atividades listadas são respostas preparadas para a travessia. Os jogadores podem propor outra forma de lidar com o perigo. O mestre pode reconhecer que a proposta elimina a exposição ou definir uma atividade na hora. O procedimento para criar e resolver essa atividade fica para a definição de **Atividades**.
+As atividades listadas são respostas preparadas para a travessia. Os jogadores podem propor outra forma de lidar com o perigo. O mestre pode reconhecer que a proposta elimina a exposição ou definir uma atividade na hora.
 
 ## Atributos de um Travel Event
 
@@ -33,7 +34,19 @@ As atividades listadas são respostas preparadas para a travessia. Os jogadores 
 | **Sucesso** | O que acontece quando o teste inicial é bem-sucedido. |
 | **Falha** | A consequência do teste malsucedido ou da falha automática. Este ramo pode incluir uma reação de última hora, com testes conforme a modalidade de viagem, ou um desafio de perícias (*Skill Challenge*) descrito aqui. |
 
-Declarar a atividade evita o efeito habitual do EH. O teste do TE resolve a resposta a uma ocorrência específica. A falha automática pula o teste inicial e leva ao ramo de **Falha**, onde ainda podem existir reações. Um TE sem EH associado também pode usar uma atividade geral, como **Vigiar**. [Exemplo de mudança na trajetória de um meteoro](eventos-de-viagem.md#mudança-súbita-na-trajetória-de-um-meteoro)
+Declarar a atividade evita o efeito habitual do EH. O teste do TE resolve a resposta a uma ocorrência específica. A falha automática pula o teste inicial e leva ao ramo de **Falha**, onde ainda podem existir reações. Um TE sem EH associado também pode usar uma atividade geral, como **Vigiar**. [Exemplo de mudança na trajetória de um meteoro](exemplos-de-viagem/chuva-de-meteoros.md#mudança-súbita-na-trajetória-de-um-meteoro)
+
+## Atributos de uma Activity
+
+| Atributo | O que registrar |
+| --- | --- |
+| **Nome** | Um verbo ou uma expressão que descreve o que o personagem faz. Exemplo: *Vigiar* ou *Observar Trajetórias dos Meteoros*. |
+| **Descrição** | O que a pessoa faz e em que contexto. Quando a ação estiver ligada a um EH, cite o perigo pelo nome e descreva como a atividade ajuda a enfrentá-lo. |
+| **Possible Event Checks** | Sugestões de perícias de D&D 5e que o mestre pode usar quando um TE pedir um teste dessa atividade. A escolha depende do evento e da abordagem do personagem. |
+| **Performing** | O que a expedição obtém ao declarar a atividade. Quando ela satisfaz os requisitos de proteção do EH, o efeito negativo habitual é evitado automaticamente. |
+| **Not Performing** | O que muda quando a atividade fica sem execução. Registre a proteção ou vantagem que deixa de estar disponível e qualquer consequência própria da omissão. Se isso deixar alguém exposto a um EH, remeta ao **Efeito negativo do perigo**. |
+
+**Como os dois campos se complementam.** O **Efeito negativo do perigo** diz o que acontece com quem fica exposto. **Not Performing** diz o que muda ao deixar de executar uma atividade específica. Se um equipamento ou outra solução já satisfizer os requisitos do EH, a expedição continua protegida. Se um TE exigir a atividade para habilitar o teste inicial, o próprio evento define o ramo de **Falha**.
 
 ## Relações entre perigo, atividade e evento
 
@@ -54,6 +67,8 @@ As relações inversas ficam em aberto. Podemos decidir se uma atividade será r
 | **Environmental Hazard (EH)** | Um campo de poços de piche expõe a expedição a solo instável ao atravessar a região. | Um enxame errante ameaça a expedição na faixa que ocupa durante a vigília. |
 | **Travel Event (TE)** | Uma passagem já desabada interrompe a rota em um hexágono específico. A expedição encontra o bloqueio ao chegar. | Uma frente de cascalho corta a rota onde a trajetória dela cruza a do grupo. |
 
-**Estáticos** já estão presentes em um ponto ou área fixa do mapa. A chegada da expedição determina quando ela os encontra. **Dinâmicos** surgem quando uma condição é atendida, e sua posição no mapa é definida durante a viagem. O critério para escolher essa posição fica para a próxima etapa.
+**Estáticos** já estão presentes em um ponto ou área fixa do mapa e permanecem ali até que algo na narrativa os altere. A expedição encontra o perigo ou o evento quando entra na área. Por exemplo, **Gases Tóxicos Vulcânicos** podem ser um EH fixo numa zona vulcânica cerca de seis hexágonos ao sul do Forte Knucklebones.
+
+**Dinâmicos** surgem quando uma condição é atendida. O fenômeno ocorre perto de onde a expedição está naquele momento, respeitando a área possível definida na ficha. Essa área pode ser uma região delimitada ou toda Avernus. A ficha indica também o que encerra o fenômeno. Por exemplo, uma rolagem de clima pode iniciar uma **Chuva de Meteoros** que afeta a região por onde a expedição viaja e cessa após oito horas, se essa for a duração estabelecida.
 
 [Ideias de perigos ambientais para Avernus](perigos-ambientais.md)
