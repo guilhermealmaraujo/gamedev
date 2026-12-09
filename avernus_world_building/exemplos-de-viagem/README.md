@@ -4,7 +4,7 @@ Cada ficha reúne um perigo ambiental, as atividades que ajudam a enfrentá-lo e
 
 | Exemplo | Perigo ambiental | Atividade | Evento de viagem |
 | --- | --- | --- | --- |
-| [Chuva de Meteoros](chuva-de-meteoros.md) | Chuva de Meteoros, dinâmica | Observar Trajetórias dos Meteoros | Mudança Súbita na Trajetória de um Meteoro |
+| [Tempestade de Meteoros](chuva-de-meteoros.md) | Tempestade de Meteoros, dinâmica | Observar Trajetórias dos Meteoros | Meteoro em Colisão |
 
 Quando uma atividade ou evento ganhar uso em várias fichas, vale dar a ele uma ficha própria e apontar para ela de cada exemplo. Assim, os exemplos mostram como as regras se combinam e as definições reutilizadas ficam em um só lugar.
 

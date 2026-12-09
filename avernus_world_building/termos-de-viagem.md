@@ -34,7 +34,7 @@ As atividades listadas são respostas preparadas para a travessia. Os jogadores 
 | **Sucesso** | O que acontece quando o teste inicial é bem-sucedido. |
 | **Falha** | A consequência do teste malsucedido ou da falha automática. Este ramo pode incluir uma reação de última hora, com testes conforme a modalidade de viagem, ou um desafio de perícias (*Skill Challenge*) descrito aqui. |
 
-Declarar a atividade evita o efeito habitual do EH. O teste do TE resolve a resposta a uma ocorrência específica. A falha automática pula o teste inicial e leva ao ramo de **Falha**, onde ainda podem existir reações. Um TE sem EH associado também pode usar uma atividade geral, como **Vigiar**. [Exemplo de mudança na trajetória de um meteoro](exemplos-de-viagem/chuva-de-meteoros.md#mudança-súbita-na-trajetória-de-um-meteoro)
+Declarar a atividade evita o efeito habitual do EH. O teste do TE resolve a resposta a uma ocorrência específica. A falha automática pula o teste inicial e leva ao ramo de **Falha**, onde ainda podem existir reações. Um TE sem EH associado também pode usar uma atividade geral, como **Vigiar**. [Exemplo de Meteoro em Colisão](exemplos-de-viagem/chuva-de-meteoros.md#meteoro-em-colisão)
 
 ## Atributos de uma Activity
 

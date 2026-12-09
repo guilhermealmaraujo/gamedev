@@ -6,7 +6,7 @@ Quando uma atividade pede um teste, a rolagem e suas consequências pertencem ao
 
 Um TE **estático** já está no ponto marcado e é encontrado quando a expedição chega. Um TE **dinâmico** surge quando uma condição é atendida, perto da expedição e dentro da área em que pode ocorrer. [Estáticos e dinâmicos](termos-de-viagem.md#perigos-e-eventos-estáticos-ou-dinâmicos)
 
-[Exemplo completo de Mudança Súbita na Trajetória de um Meteoro](exemplos-de-viagem/chuva-de-meteoros.md#mudança-súbita-na-trajetória-de-um-meteoro)
+[Exemplo completo de Meteoro em Colisão](exemplos-de-viagem/chuva-de-meteoros.md#meteoro-em-colisão)
 
 ## Ideias adaptadas do vídeo
 
