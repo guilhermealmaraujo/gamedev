@@ -56,3 +56,14 @@ Horário de Londres, registrado na criação do log.
 2. **Retomar as pendências de travessia.** Usar os dois exemplos para conferir quem precisa agir, quais modalidades de viagem se aplicam, quando ações ocorrem em paralelo e como tratar equipamento ou soluções improvisadas. Para ocorrências dinâmicas com alcance regional, definir onde aparecem em relação à expedição e quais sinais permitem reagir.
 3. **Retomar a tabela de velocidade e CD.** Definir os valores quando as faixas de velocidade de viagem estiverem prontas.
 4. **Tentar traçar duas rotas para salvar Elturel.** Partir de Knucklebones, identificar as pistas e paradas de cada rota e contar os hexágonos, incluindo o retorno se a solução exigir. Usar as duas rotas para testar se a hipótese de 10 km por hexágono dá uma margem razoável dentro dos 15 dias.
+
+## 10 de dezembro de 2026 — Gases Tóxicos Vulcânicos
+
+**Nesta sessão.** Criamos o EH estático **Área Massiva de Gases Tóxicos Vulcânicos**, ao sul de Knucklebones, e a ficha da **Máscara de Gás Averniana**. Equipada, a máscara protege completamente e sem teste. Sem ela, cada viajante exposto faz uma salvaguarda de Constituição CD 15 por hora. Cada falha causa 1d4 de dano de veneno. A condição Envenenado dura até sair da área. [Ficha dos gases vulcânicos](exemplos-de-viagem/gases-toxicos-vulcanicos.md)
+
+**Próxima sessão.**
+
+1. **Criar um Travel Event para os Gases Tóxicos Vulcânicos.** Definir o que acontece, quais testes se aplicam e o que resulta do sucesso ou da falha. Especificar como a máscara afeta a resposta ao evento.
+2. **Retomar as regras de travessia.** Usar os gases e os meteoros para conferir quem precisa agir, quais modalidades se aplicam, quando ações ocorrem em paralelo e como tratar equipamento ou soluções improvisadas. Para ocorrências dinâmicas regionais, definir onde aparecem e que sinais dão tempo de reagir.
+3. **Retomar a tabela de velocidade e CD.** Definir os valores quando as faixas de velocidade de viagem estiverem prontas.
+4. **Tentar traçar duas rotas para salvar Elturel.** Partir de Knucklebones, identificar pistas e paradas e contar os hexágonos, incluindo o retorno se necessário. Comparar as rotas para testar a escala de 10 km por hexágono dentro do prazo de 15 dias.
