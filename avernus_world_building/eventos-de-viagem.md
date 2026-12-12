@@ -1,10 +1,10 @@
 # Ideias de eventos de viagem de Avernus
 
-Ocorrências que podem surgir durante uma travessia. Veja também as [ideias de perigos ambientais](perigos-ambientais.md) e o [glossário de viagem](termos-de-viagem.md).
+Ocorrências que podem surgir durante uma travessia. Veja também as [ideias de perigos ambientais](perigos-ambientais.md) e o [glossário de viagem](regras-de-travessia-hexmap.md).
 
-Quando uma atividade pede um teste, a rolagem e suas consequências pertencem ao evento de viagem. A proteção contra o perigo ambiental já é resolvida pela declaração das atividades exigidas.
+O campo **Perigo** do TE indica quem pode testar e o que acontece na falha. Considere o que o grupo já estava fazendo para decidir quem está preparado para reagir. [Atributos de um TE](regras-de-travessia-hexmap.md#atributos-de-um-travel-event)
 
-Um TE **estático** já está no ponto marcado e é encontrado quando a expedição chega. Um TE **dinâmico** surge quando uma condição é atendida, perto da expedição e dentro da área em que pode ocorrer. [Estáticos e dinâmicos](termos-de-viagem.md#perigos-e-eventos-estáticos-ou-dinâmicos)
+Um TE **estático** já está no ponto marcado e é encontrado quando a expedição chega. Um TE **dinâmico** surge quando uma condição é atendida, perto da expedição e dentro da área em que pode ocorrer. [Estáticos e dinâmicos](regras-de-travessia-hexmap.md#perigos-e-eventos-estáticos-ou-dinâmicos)
 
 [Exemplo completo de Meteoro em Colisão](exemplos-de-viagem/chuva-de-meteoros.md#meteoro-em-colisão)
 

@@ -2,9 +2,9 @@
 
 Ideias para o hexmap, começando pelos arredores do [Forte Knucklebones](localizacoes/forte-knucklebones.md). As ocorrências concretas estão na [lista de eventos de viagem](eventos-de-viagem.md).
 
-Declarar as atividades exigidas evita automaticamente o efeito negativo do perigo, sem teste. Veja a [regra no glossário](termos-de-viagem.md#atributos-de-um-environmental-hazard).
+Uma solução que satisfaça o **Custo** oferece a proteção descrita no EH sem teste. Veja [como resolver a travessia](regras-de-travessia-hexmap.md#como-resolver-a-travessia).
 
-Na ficha completa do EH, registre o **Tipo**. Um perigo estático já existe em um ponto ou área fixa, indicada na descrição. Para um perigo dinâmico, registre a condição de surgimento, a área em que pode ocorrer e o que o encerra. Uma rolagem de clima, por exemplo, pode iniciar uma **Chuva de Meteoros** por oito horas na região da expedição. [Estáticos e dinâmicos](termos-de-viagem.md#perigos-e-eventos-estáticos-ou-dinâmicos)
+Na ficha completa do EH, registre a **Distribuição no mapa**. Um perigo estático já existe em um ponto ou área fixa. Para um perigo dinâmico, registre a condição de surgimento, a área em que pode ocorrer e o que o encerra. [Estáticos e dinâmicos](regras-de-travessia-hexmap.md#perigos-e-eventos-estáticos-ou-dinâmicos)
 
 | Perigo | Descrição | Onde pode ocorrer |
 | --- | --- | --- |

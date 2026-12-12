@@ -5,18 +5,10 @@ Exemplo de travessia em elaboração. [Índice de exemplos](README.md)
 ## Environmental Hazard
 
 - **Nome** — Tempestade de Meteoros.
-- **Tipo** — Dinâmico. O EH começa quando a rolagem de clima seleciona **Chuva de Meteoros** e afeta toda Avernus, sem uma área delimitada no hexmap. Termina quando acaba a duração do resultado de clima.
 - **Descrição** — O céu cor de ferrugem se rasga em riscos de fogo. No horizonte, um clarão branco recorta as serras por um instante. O estrondo chega depois, e outro rastro já desce na direção das planícies à frente.
-- **Proteção** — Um membro da expedição declara **Observar Trajetórias dos Meteoros** e avisa o grupo para que possa desviar.
-- **Efeito negativo do perigo** — Enquanto a expedição viaja sob a tempestade, o TE **Meteoro em Colisão** ocorre **a cada hora** se ninguém estiver executando **Observar Trajetórias dos Meteoros**. Com a atividade em execução, o TE ocorre **a cada duas horas**.
-
-## Activity
-
-- **Nome** — Observar Trajetórias dos Meteoros.
-- **Descrição** — Acompanhar os rastros no céu e avisar a expedição sobre as trajetórias que cruzam o caminho.
-- **Possible Event Checks** — Percepção ou Natureza são sugestões para o mestre, conforme a abordagem.
-- **Performing** — A atividade reduz automaticamente a frequência do TE **Meteoro em Colisão** para uma vez a cada duas horas.
-- **Not Performing** — O TE **Meteoro em Colisão** segue a frequência de uma vez por hora, conforme o **Efeito negativo do perigo**.
+- **Custo** — Uma pessoa dedicada a perceber trajetórias perigosas e avisar o grupo a tempo. Em veículo, ela pode fazer isso em paralelo com quem pilota. Observar o céu é uma abordagem possível.
+- **Distribuição no mapa** — Dinâmico. Começa quando a rolagem de clima seleciona **Chuva de Meteoros**, afeta toda Avernus e termina quando acaba a duração do resultado de clima.
+- **Perigo** — Durante a viagem, o TE [Meteoro em Colisão](#meteoro-em-colisão) ocorre **a cada hora** se a expedição estiver exposta. Com uma solução que satisfaça o custo, ocorre **a cada duas horas**.
 
 ## Travel Event
 
@@ -24,9 +16,7 @@ Exemplo de travessia em elaboração. [Índice de exemplos](README.md)
 
 - **Nome** — Meteoro em Colisão.
 - **Descrição** — Um meteoro risca o céu, vindo de lado. Num instante, o rastro de fogo muda de rumo e aponta para o trecho que a expedição está prestes a cruzar.
-- **Teste de atividade sugerido** — Quem já estava executando **Observar Trajetórias dos Meteoros** pode fazer um teste para avisar o grupo a tempo. Consulte a **tabela de velocidade e CD** (a definir) usando a velocidade da expedição quando o evento começou. Se ninguém estava executando a atividade, vá direto para **Falha**.
-- **Sucesso** — O aviso chega a tempo e a expedição sai da trajetória do impacto.
-- **Falha** — O meteoro cai na rota e resta uma reação de última hora. Para Destreza ou Pilotagem, consulte a mesma **tabela de velocidade e CD**.
+- **Perigo** — Quem já estava em condições de perceber a mudança e avisar a expedição pode fazer um teste, por exemplo de Percepção ou Natureza, conforme a abordagem. Use a **tabela de velocidade e CD** (a definir) com a velocidade da expedição quando o evento começou. Se passar, o grupo sai da trajetória do impacto. Se falhar ou se ninguém puder avisar a tempo, o meteoro cai na rota e resta uma reação de última hora. Use a mesma tabela de velocidade e CD para a reação.
   - **A pé** — Cada criatura exposta na trajetória faz uma salvaguarda de Destreza. Quem falhar sofre **2d6 de fogo + 2d6 de concussão**. Quem passar sofre metade do dano.
   - **Em veículo terrestre** — O piloto faz um teste de Pilotagem. Se falhar, o veículo sofre **2d6 de fogo + 2d6 de concussão**. Se passar, o veículo sofre metade do dano. Se receber **mais de 10 pontos de dano desse impacto**, aplique imediatamente **Flip**, resultado 20 da tabela **Mishaps** de *Descent into Avernus*, Apêndice B, p. 220.
 
